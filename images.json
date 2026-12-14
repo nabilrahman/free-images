@@ -445,6 +445,150 @@
    ]
   },
   {
+   "name": "Chinese myths",
+   "era": "Ancient Chinese myth, written down from c. 400 BCE",
+   "page": "https://nabilrahman.com/chinese",
+   "repo": "https://github.com/nabilrahman/chinese-prints",
+   "images": [
+    {
+     "slug": "china-pangu",
+     "title": "Pangu Separates Heaven and Earth",
+     "description": "Pangu grew inside the cosmic egg for eighteen thousand years. Here he breaks out with his axe and pushes the light sky up and the heavy earth down.",
+     "page": "https://nabilrahman.com/chinese#w-china-pangu",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-pangu-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-pangu-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-pangu-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-pangu-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-pangu-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "china-shennong",
+     "title": "Shennong, the Divine Farmer",
+     "description": "Shennong on a mountainside studying a herb against the light. He tasted hundreds of plants to learn which heal and which harm, and taught people to plough.",
+     "page": "https://nabilrahman.com/chinese#w-china-shennong",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-shennong-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-shennong-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-shennong-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-shennong-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-shennong-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "china-yu",
+     "title": "Yu the Great Tames the Flood",
+     "description": "Yu with his spade and straw rain cape, knee-deep in the draining flood. Where his father had built dams and failed, Yu dug channels and led the water to the sea.",
+     "page": "https://nabilrahman.com/chinese#w-china-yu",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-yu-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-yu-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-yu-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-yu-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-yu-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "china-houyi",
+     "title": "Hou Yi, the Divine Archer",
+     "description": "Hou Yi with his red bow after shooting down nine of the ten suns that were scorching the earth, leaving one to give light.",
+     "page": "https://nabilrahman.com/chinese#w-china-houyi",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-houyi-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-houyi-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-houyi-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-houyi-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/chinese-prints/main/china-houyi-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
    "name": "Shiva",
    "era": "Vedic and Puranic India",
    "page": "https://nabilrahman.com/shiva",
@@ -733,6 +877,150 @@
    ]
   },
   {
+   "name": "Irish myths",
+   "era": "Irish legend, written down c. 700–1400 CE",
+   "page": "https://nabilrahman.com/celtic",
+   "repo": "https://github.com/nabilrahman/celtic-prints",
+   "images": [
+    {
+     "slug": "celtic-dagda",
+     "title": "The Dagda",
+     "description": "The father of the gods in a green hollow at dusk, his great club on his shoulder, his cauldron that never runs empty steaming beside him and his harp hung on an oak.",
+     "page": "https://nabilrahman.com/celtic#w-celtic-dagda",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-dagda-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-dagda-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-dagda-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-dagda-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-dagda-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "celtic-lugh",
+     "title": "Lugh of the Long Arm",
+     "description": "Lugh arriving at the gate of Tara at sunrise, his spear blazing with light, a sling at his belt. He was let in because he alone was master of every art.",
+     "page": "https://nabilrahman.com/celtic#w-celtic-lugh",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-lugh-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-lugh-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-lugh-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-lugh-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-lugh-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "celtic-fionn",
+     "title": "Fionn and the Salmon of Knowledge",
+     "description": "The young Fionn by the River Boyne, cooking the Salmon of Knowledge for his master. He burns his thumb on its skin, puts it in his mouth, and all the world’s wisdom comes to him.",
+     "page": "https://nabilrahman.com/celtic#w-celtic-fionn",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-fionn-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-fionn-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-fionn-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-fionn-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-fionn-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "celtic-cuchulainn",
+     "title": "Cú Chulainn at the Ford",
+     "description": "Cú Chulainn alone in the winter ford, guarding Ulster against Queen Medb’s army with the spear Gáe Bulg, his chariot and its grey and black horses waiting on the bank.",
+     "page": "https://nabilrahman.com/celtic#w-celtic-cuchulainn",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-cuchulainn-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-cuchulainn-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-cuchulainn-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-cuchulainn-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/celtic-prints/main/celtic-cuchulainn-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
    "name": "Christ",
    "era": "1st century CE",
    "page": "https://nabilrahman.com/jesus",
@@ -869,6 +1157,150 @@
       },
       "billboard": {
        "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/crucifixion-shroud-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Aztec and Maya myths",
+   "era": "Mesoamerica, c. 250–1521 CE",
+   "page": "https://nabilrahman.com/aztec-maya",
+   "repo": "https://github.com/nabilrahman/mesoamerica-prints",
+   "images": [
+    {
+     "slug": "mesoam-maize-god",
+     "title": "The Maize God Reborn",
+     "description": "The Maize God rising from the cracked shell of the turtle that is the earth, while his sons the Hero Twins pour water to make him grow, as on Classic Maya painted plates.",
+     "page": "https://nabilrahman.com/aztec-maya#w-mesoam-maize-god",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-maize-god-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-maize-god-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-maize-god-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-maize-god-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-maize-god-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "mesoam-hunahpu",
+     "title": "Hunahpu and Seven Macaw",
+     "description": "Hunahpu with his blowgun in the forest at dawn, looking up at Seven Macaw, the vain bird who claimed to be the sun, in the nance tree where the twins shot him down.",
+     "page": "https://nabilrahman.com/aztec-maya#w-mesoam-hunahpu",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-hunahpu-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-hunahpu-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-hunahpu-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-hunahpu-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-hunahpu-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "mesoam-quetzalcoatl",
+     "title": "Quetzalcoatl, Priest-King of Tollan",
+     "description": "Topiltzin Quetzalcoatl before his temple at sunset in a cape of quetzal feathers and the shell jewel of the wind, the feathered serpent coiling in the clouds behind him.",
+     "page": "https://nabilrahman.com/aztec-maya#w-mesoam-quetzalcoatl",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-quetzalcoatl-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-quetzalcoatl-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-quetzalcoatl-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-quetzalcoatl-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-quetzalcoatl-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "mesoam-nezahualcoyotl",
+     "title": "Nezahualcoyotl in His Garden",
+     "description": "The poet-king in his hillside garden at Texcotzinco above the lake, a painted book on his knee and a flower in his hand, a mockingbird singing beside him.",
+     "page": "https://nabilrahman.com/aztec-maya#w-mesoam-nezahualcoyotl",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-nezahualcoyotl-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-nezahualcoyotl-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-nezahualcoyotl-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-nezahualcoyotl-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesoamerica-prints/main/mesoam-nezahualcoyotl-billboard-6912x9216.jpg",
        "width": 6912,
        "height": 9216
       }
@@ -1165,6 +1597,438 @@
    ]
   },
   {
+   "name": "The Shahnameh",
+   "era": "Persian Book of Kings, finished c. 1010 CE",
+   "page": "https://nabilrahman.com/shahnameh",
+   "repo": "https://github.com/nabilrahman/shahnameh-prints",
+   "images": [
+    {
+     "slug": "shahnameh-jamshid",
+     "title": "Jamshid on the First Nowruz",
+     "description": "Jamshid ruled in an age without sickness or death. He had his jewelled throne lifted into the sky, and the people named that day Nowruz, the new day. Later poets gave him the cup of Jam, in which the whole world could be seen.",
+     "page": "https://nabilrahman.com/shahnameh#w-shahnameh-jamshid",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-jamshid-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-jamshid-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-jamshid-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-jamshid-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-jamshid-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "shahnameh-kaveh",
+     "title": "Kaveh Raises the Apron",
+     "description": "The tyrant Zahhak, with serpents growing from his shoulders, fed them on the brains of young men. When the blacksmith Kaveh’s last son was taken, he raised his leather apron on a spear and the people rose behind him.",
+     "page": "https://nabilrahman.com/shahnameh#w-shahnameh-kaveh",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-kaveh-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-kaveh-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-kaveh-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-kaveh-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-kaveh-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "shahnameh-zal",
+     "title": "Zal and the Simurgh",
+     "description": "Zal was born with white hair, and his father left him on Mount Alborz. The Simurgh raised him in her nest, and when he went back to the world she gave him a feather to burn if he ever needed her.",
+     "page": "https://nabilrahman.com/shahnameh#w-shahnameh-zal",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-zal-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-zal-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-zal-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-zal-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-zal-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "shahnameh-rostam",
+     "title": "Rostam and Rakhsh",
+     "description": "Zal’s son Rostam, the greatest hero of the poem, in his tiger-skin coat with the ox-headed mace of his forebears. Beside him Rakhsh, the stallion only he could ride.",
+     "page": "https://nabilrahman.com/shahnameh#w-shahnameh-rostam",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-rostam-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-rostam-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-rostam-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-rostam-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shahnameh-prints/main/shahnameh-rostam-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Polynesian voyaging legends",
+   "era": "Pacific voyaging, c. 1000–1300 CE",
+   "page": "https://nabilrahman.com/polynesian",
+   "repo": "https://github.com/nabilrahman/polynesian-prints",
+   "images": [
+    {
+     "slug": "poly-rata",
+     "title": "Rātā and the Forest",
+     "description": "Rātā cut down a great tree for his canoe without asking Tāne, god of the forest, and each night the birds and insects stood it up again. When he asked properly, they built the canoe for him overnight.",
+     "page": "https://nabilrahman.com/polynesian#w-poly-rata",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-rata-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-rata-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-rata-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-rata-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-rata-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "poly-hawaiiloa",
+     "title": "Hawaiʻiloa Finds the Islands",
+     "description": "The fisherman and navigator who in one Hawaiian tradition first sailed to the islands, pointing to the star Hōkūleʻa at dawn as a green island rises from the sea.",
+     "page": "https://nabilrahman.com/polynesian#w-poly-hawaiiloa",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-hawaiiloa-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-hawaiiloa-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-hawaiiloa-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-hawaiiloa-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-hawaiiloa-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "poly-kupe-octopus",
+     "title": "Kupe and the Great Octopus",
+     "description": "Kupe in rough seas with his taiaha raised, chasing the great octopus Te Wheke-a-Muturangi from Hawaiki across the ocean to the strait where he killed it.",
+     "page": "https://nabilrahman.com/polynesian#w-poly-kupe-octopus",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-kupe-octopus-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-kupe-octopus-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-kupe-octopus-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-kupe-octopus-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-kupe-octopus-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "poly-kupe",
+     "title": "Kupe Steers by the Stars",
+     "description": "Kupe at the steering paddle of his voyaging canoe at night under the Milky Way, a long white cloud on the horizon ahead: Aotearoa, New Zealand.",
+     "page": "https://nabilrahman.com/polynesian#w-poly-kupe",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-kupe-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-kupe-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-kupe-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-kupe-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/polynesian-prints/main/poly-kupe-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Inca legends",
+   "era": "Tawantinsuyu, 1400s–1530s CE",
+   "page": "https://nabilrahman.com/inca",
+   "repo": "https://github.com/nabilrahman/inca-prints",
+   "images": [
+    {
+     "slug": "inca-viracocha",
+     "title": "Viracocha Walks Into the Sea",
+     "description": "Viracocha made the sun, moon and people at Lake Titicaca, then walked the land as a humble teacher in a long robe. At the coast he said farewell and walked away across the Pacific.",
+     "page": "https://nabilrahman.com/inca#w-inca-viracocha",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-viracocha-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-viracocha-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-viracocha-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-viracocha-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-viracocha-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "inca-manco-capac",
+     "title": "Manco Cápac Rises from the Lake",
+     "description": "Manco Cápac rising from Lake Titicaca at dawn with the golden staff his father the Sun gave him. Where it sank into the earth, he founded Cusco.",
+     "page": "https://nabilrahman.com/inca#w-inca-manco-capac",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-manco-capac-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-manco-capac-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-manco-capac-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-manco-capac-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-manco-capac-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "inca-pachacuti",
+     "title": "Pachacuti at Machu Picchu",
+     "description": "Pachacuti on a terrace at Machu Picchu, the estate built for him. In legend the stones of the field rose as warriors to help him save Cusco, and he rebuilt the empire.",
+     "page": "https://nabilrahman.com/inca#w-inca-pachacuti",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-pachacuti-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-pachacuti-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-pachacuti-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-pachacuti-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-pachacuti-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "inca-khipu-keeper",
+     "title": "The Keeper of the Knots",
+     "description": "A khipu keeper in a stone storehouse reading a khipu, cords of dyed wool tied with knots that held the empire’s numbers, histories and songs.",
+     "page": "https://nabilrahman.com/inca#w-inca-khipu-keeper",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-khipu-keeper-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-khipu-keeper-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-khipu-keeper-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-khipu-keeper-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/inca-prints/main/inca-khipu-keeper-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
    "name": "Persian and Mughal miniatures",
    "era": "1500s–1600s CE",
    "page": "https://nabilrahman.com/miniatures",
@@ -1307,7 +2171,151 @@
      }
     }
    ]
+  },
+  {
+   "name": "The Kalevala",
+   "era": "Finnish epic, compiled 1835–1849 from older songs",
+   "page": "https://nabilrahman.com/kalevala",
+   "repo": "https://github.com/nabilrahman/kalevala-prints",
+   "images": [
+    {
+     "slug": "kalevala-vainamoinen",
+     "title": "Väinämöinen Plays the Kantele",
+     "description": "Väinämöinen plays the kantele he made from the jawbone of a giant pike. Every creature of the forest, air and water comes to listen, and they weep at his playing.",
+     "page": "https://nabilrahman.com/kalevala#w-kalevala-vainamoinen",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-vainamoinen-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-vainamoinen-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-vainamoinen-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-vainamoinen-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-vainamoinen-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "kalevala-ilmarinen",
+     "title": "Ilmarinen Forges the Sampo",
+     "description": "Ilmarinen, the smith who hammered out the sky, forges the Sampo, a magic mill that grinds out grain, salt and coin. It is the price Louhi, mistress of the North, sets for her daughter.",
+     "page": "https://nabilrahman.com/kalevala#w-kalevala-ilmarinen",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-ilmarinen-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-ilmarinen-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-ilmarinen-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-ilmarinen-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-ilmarinen-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "kalevala-lemminkainen",
+     "title": "Lemminkäinen at the River of Death",
+     "description": "Lemminkäinen goes to shoot the swan of Tuonela, the river of the dead, to win a bride. He is killed there and thrown in the river; his mother rakes him from the water and brings him back to life.",
+     "page": "https://nabilrahman.com/kalevala#w-kalevala-lemminkainen",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-lemminkainen-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-lemminkainen-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-lemminkainen-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-lemminkainen-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-lemminkainen-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "kalevala-vainamoinen-departs",
+     "title": "Väinämöinen Sails Away",
+     "description": "At the end of the epic a new king is born and the old singer’s time is over. Väinämöinen sails away in a copper boat, leaving his kantele and songs behind for the people.",
+     "page": "https://nabilrahman.com/kalevala#w-kalevala-vainamoinen-departs",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-vainamoinen-departs-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-vainamoinen-departs-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-vainamoinen-departs-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-vainamoinen-departs-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/kalevala-prints/main/kalevala-vainamoinen-departs-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
   }
  ],
- "image_count": 36
+ "image_count": 64
 }
