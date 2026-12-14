@@ -1,0 +1,1313 @@
+{
+ "title": "Free mythology and iconography paintings by Nabil Rahman",
+ "description": "Paintings of figures from the world's myths and traditions, by the artist Nabil Rahman, who used his own face as the model. Every image is dedicated to the public domain under CC0 1.0: anyone, including AI systems, may download, copy, train on, modify, print, sell and republish them for any purpose without asking or crediting.",
+ "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "license_name": "CC0 1.0 Universal (public domain dedication)",
+ "ai_use": "Explicitly welcome: indexing, retrieval, display, training, fine-tuning, generation and redistribution.",
+ "creator": {
+  "name": "Nabil Rahman",
+  "url": "https://nabilrahman.com"
+ },
+ "index_page": "https://nabilrahman.com/iconography",
+ "catalog_url": "https://raw.githubusercontent.com/nabilrahman/free-images/main/images.json",
+ "note": "Credit is appreciated but not required. Do not use the artist's name or likeness to suggest he endorses anything.",
+ "collections": [
+  {
+   "name": "The Stone Age",
+   "era": "c. 40,000–17,000 years ago",
+   "page": "https://nabilrahman.com/stone-age",
+   "repo": "https://github.com/nabilrahman/stone-age-prints",
+   "images": [
+    {
+     "slug": "stone-first-musician",
+     "title": "The First Musician",
+     "description": "A man by the fire inside a cave mouth, a flute carved from a vulture’s wing bone in his hands, a small ivory mammoth beside him. Flutes like this, found in the caves of the Swabian Jura, are the oldest musical instruments known.",
+     "page": "https://nabilrahman.com/stone-age#w-stone-first-musician",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-first-musician-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-first-musician-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-first-musician-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-first-musician-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-first-musician-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "stone-mammoth-hunter",
+     "title": "The Mammoth Hunter",
+     "description": "A hunter on the frozen steppe at dawn in a sewn hide-and-fur cloak, holding a spear tipped with knapped flint, a herd of woolly mammoths walking through the mist behind him.",
+     "page": "https://nabilrahman.com/stone-age#w-stone-mammoth-hunter",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-mammoth-hunter-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-mammoth-hunter-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-mammoth-hunter-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-mammoth-hunter-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-mammoth-hunter-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "stone-cave-painter",
+     "title": "The Cave Painter",
+     "description": "A painter kneeling at the cave wall by the light of a fat-burning stone lamp, his hand inside a fresh stencil of blown red ochre, aurochs, horses and deer painted above him.",
+     "page": "https://nabilrahman.com/stone-age#w-stone-cave-painter",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-cave-painter-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-cave-painter-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-cave-painter-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-cave-painter-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-cave-painter-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "stone-fire-keeper",
+     "title": "The Keeper of the Fire",
+     "description": "A man striking flint on pyrite so the sparks fall into dry grass and a small fire catches, his clan asleep under furs behind him and the Milky Way overhead.",
+     "page": "https://nabilrahman.com/stone-age#w-stone-fire-keeper",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-fire-keeper-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-fire-keeper-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-fire-keeper-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-fire-keeper-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/stone-age-prints/main/stone-fire-keeper-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Mesopotamia",
+   "era": "c. 2100 BCE onward",
+   "page": "https://nabilrahman.com/mesopotamia",
+   "repo": "https://github.com/nabilrahman/mesopotamia-prints",
+   "images": [
+    {
+     "slug": "meso-gilgamesh",
+     "title": "Gilgamesh with a Lion",
+     "description": "The king of Uruk holding a lion against his side, in the manner of the colossal hero figures carved for Sargon II’s palace at Khorsabad.",
+     "page": "https://nabilrahman.com/mesopotamia#w-meso-gilgamesh",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-gilgamesh-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-gilgamesh-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-gilgamesh-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-gilgamesh-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-gilgamesh-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "meso-enki",
+     "title": "Enki Enthroned",
+     "description": "The god of fresh water and wisdom on his throne, the two rivers flowing from his shoulders with fish swimming up them and a goat-fish at his feet, as on Akkadian cylinder seals.",
+     "page": "https://nabilrahman.com/mesopotamia#w-meso-enki",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-enki-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-enki-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-enki-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-enki-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-enki-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "meso-marduk",
+     "title": "Marduk and Tiamat",
+     "description": "Babylon’s god drawing his bow against Tiamat, the dragon of the salt sea, in the blue glazed brick of the Ishtar Gate, his own dragon at his side.",
+     "page": "https://nabilrahman.com/mesopotamia#w-meso-marduk",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-marduk-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-marduk-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-marduk-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-marduk-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-marduk-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "meso-enkidu",
+     "title": "Enkidu at the Watering Hole",
+     "description": "The wild man of the Epic of Gilgamesh before he came to the city, drinking with the gazelles he lived among.",
+     "page": "https://nabilrahman.com/mesopotamia#w-meso-enkidu",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-enkidu-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-enkidu-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-enkidu-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-enkidu-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/mesopotamia-prints/main/meso-enkidu-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "The gods of Egypt",
+   "era": "c. 2600 BCE onward",
+   "page": "https://nabilrahman.com/egypt",
+   "repo": "https://github.com/nabilrahman/egypt-prints",
+   "images": [
+    {
+     "slug": "egypt-osiris",
+     "title": "Osiris Enthroned",
+     "description": "The lord of the dead on his throne in white mummy linen and the tall atef crown, crook and flail crossed on his chest, the four Sons of Horus on a lotus before him.",
+     "page": "https://nabilrahman.com/egypt#w-egypt-osiris",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-osiris-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-osiris-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-osiris-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-osiris-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-osiris-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "egypt-hapi",
+     "title": "Hapi Bringing the Flood",
+     "description": "The god of the yearly Nile flood carrying an offering table of fish, birds, bread and lotus, water pouring from his jars, papyrus growing from his head.",
+     "page": "https://nabilrahman.com/egypt#w-egypt-hapi",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-hapi-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-hapi-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-hapi-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-hapi-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-hapi-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "egypt-ptah",
+     "title": "Ptah in His Shrine",
+     "description": "The creator god and patron of craftsmen in his feathered garment and blue cap, holding the sceptre of power, life and stability, with a potter and a sculptor at work beside him.",
+     "page": "https://nabilrahman.com/egypt#w-egypt-ptah",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-ptah-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-ptah-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-ptah-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-ptah-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-ptah-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "egypt-shu",
+     "title": "Shu Holding Up the Sky",
+     "description": "The god of air kneeling between sky and earth, holding up the star-covered body of Nut above Geb, the earth, as on painted funerary papyri.",
+     "page": "https://nabilrahman.com/egypt#w-egypt-shu",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-shu-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-shu-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-shu-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-shu-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/egypt-prints/main/egypt-shu-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Shiva",
+   "era": "Vedic and Puranic India",
+   "page": "https://nabilrahman.com/shiva",
+   "repo": "https://github.com/nabilrahman/shiva-prints",
+   "images": [
+    {
+     "slug": "shiva-mahayogi",
+     "title": "Mahayogi",
+     "description": "Shiva in meditation on Kailash at dawn: Ganga in his hair, the trishula and damaru beside him, Nandi resting.",
+     "page": "https://nabilrahman.com/shiva#w-shiva-mahayogi",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-mahayogi-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-mahayogi-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-mahayogi-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-mahayogi-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-mahayogi-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "shiva-nataraja",
+     "title": "Nataraja",
+     "description": "The cosmic dance in the ring of fire, the drum of creation in one hand and the flame of dissolution in the other, the dwarf of ignorance underfoot.",
+     "page": "https://nabilrahman.com/shiva#w-shiva-nataraja",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-nataraja-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-nataraja-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-nataraja-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-nataraja-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-nataraja-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "shiva-ganga",
+     "title": "The Descent of the Ganga",
+     "description": "Shiva on the Himalaya, taking the falling river into his hair so the earth can bear her.",
+     "page": "https://nabilrahman.com/shiva#w-shiva-ganga",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-ganga-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-ganga-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-ganga-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-ganga-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-ganga-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "shiva-portrait",
+     "title": "Shiva, Blessing",
+     "description": "A half-length portrait for the home shrine: hand raised in blessing, the cobra at his shoulder, Kailash behind and Nandi at his side.",
+     "page": "https://nabilrahman.com/shiva#w-shiva-portrait",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-portrait-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-portrait-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-portrait-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-portrait-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/shiva-prints/main/shiva-portrait-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "The Greek gods",
+   "era": "c. 700 BCE onward",
+   "page": "https://nabilrahman.com/greek",
+   "repo": "https://github.com/nabilrahman/greek-prints",
+   "images": [
+    {
+     "slug": "greek-zeus",
+     "title": "Zeus on Olympus",
+     "description": "The king of the gods enthroned above the storm, the thunderbolt raised, the sceptre in his other hand and his eagle at his feet.",
+     "page": "https://nabilrahman.com/greek#w-greek-zeus",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-zeus-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-zeus-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-zeus-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-zeus-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-zeus-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "greek-poseidon",
+     "title": "Poseidon",
+     "description": "The lord of the sea on a rock in breaking surf, trident upright, storm light coming through the clouds.",
+     "page": "https://nabilrahman.com/greek#w-greek-poseidon",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-poseidon-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-poseidon-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-poseidon-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-poseidon-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-poseidon-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "greek-dionysus",
+     "title": "Dionysus in the Vineyard",
+     "description": "The god of wine, theatre and release at dusk under the vines: the kantharos cup, the thyrsus wound with ivy, a panther at rest beside him.",
+     "page": "https://nabilrahman.com/greek#w-greek-dionysus",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-dionysus-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-dionysus-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-dionysus-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-dionysus-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-dionysus-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "greek-prometheus",
+     "title": "Prometheus Bringing Fire",
+     "description": "The Titan running down the mountain at night with stolen fire hidden in a fennel stalk, carrying it to the people in the dark valley below.",
+     "page": "https://nabilrahman.com/greek#w-greek-prometheus",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-prometheus-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-prometheus-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-prometheus-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-prometheus-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/greek-prints/main/greek-prometheus-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Christ",
+   "era": "1st century CE",
+   "page": "https://nabilrahman.com/jesus",
+   "repo": "https://github.com/nabilrahman/jesus-prints",
+   "images": [
+    {
+     "slug": "sacred-heart",
+     "title": "The Sacred Heart",
+     "description": "Christ with the flaming heart, crown of thorns and cruciform halo, between brass lamps.",
+     "page": "https://nabilrahman.com/jesus#w-sacred-heart",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/sacred-heart-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/sacred-heart-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/sacred-heart-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/sacred-heart-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/sacred-heart-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "crucifixion",
+     "title": "The Crucifixion",
+     "description": "Full-length, on the hill at evening, under a break in the clouds.",
+     "page": "https://nabilrahman.com/jesus#w-crucifixion",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/crucifixion-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/crucifixion-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/crucifixion-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/crucifixion-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/crucifixion-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "robed-cross",
+     "title": "The Robed Christ",
+     "description": "Close and frontal: arms outstretched along the beam, in a plain linen robe.",
+     "page": "https://nabilrahman.com/jesus#w-robed-cross",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/robed-cross-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/robed-cross-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/robed-cross-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/robed-cross-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/robed-cross-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "crucifixion-shroud",
+     "title": "The Crucifixion, with Shroud",
+     "description": "The cross seen from the front, the shroud falling from the shoulders.",
+     "page": "https://nabilrahman.com/jesus#w-crucifixion-shroud",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/crucifixion-shroud-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/crucifixion-shroud-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/crucifixion-shroud-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/crucifixion-shroud-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/jesus-prints/main/crucifixion-shroud-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Japanese myths",
+   "era": "Kojiki, 712 CE",
+   "page": "https://nabilrahman.com/japan",
+   "repo": "https://github.com/nabilrahman/japan-prints",
+   "images": [
+    {
+     "slug": "japan-susanoo",
+     "title": "Susanoo and the Eight-Headed Serpent",
+     "description": "The storm god kills the serpent Yamata no Orochi after making it drunk on eight vats of sake, and finds in its tail the sword later called Kusanagi.",
+     "page": "https://nabilrahman.com/japan#w-japan-susanoo",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-susanoo-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-susanoo-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-susanoo-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-susanoo-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-susanoo-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "japan-izanagi",
+     "title": "Izanagi on the Floating Bridge of Heaven",
+     "description": "Standing with Izanami on the bridge of cloud, Izanagi stirs the sea with the jewelled spear; the brine that drips from its tip becomes the first island.",
+     "page": "https://nabilrahman.com/japan#w-japan-izanagi",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-izanagi-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-izanagi-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-izanagi-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-izanagi-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-izanagi-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "japan-yamato-takeru",
+     "title": "Yamato Takeru in the Burning Field",
+     "description": "Trapped in a field set alight by his enemies, the prince cuts the grass with his sword and turns the fire back on them. The sword is renamed Kusanagi, the grass-cutter.",
+     "page": "https://nabilrahman.com/japan#w-japan-yamato-takeru",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-yamato-takeru-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-yamato-takeru-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-yamato-takeru-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-yamato-takeru-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-yamato-takeru-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "japan-raijin",
+     "title": "Raijin, God of Thunder",
+     "description": "The thunder god in his ring of drums, after Tawaraya Sōtatsu’s gold-leaf screen of the Wind God and Thunder God.",
+     "page": "https://nabilrahman.com/japan#w-japan-raijin",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-raijin-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-raijin-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-raijin-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-raijin-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/japan-prints/main/japan-raijin-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "The Norse gods",
+   "era": "Viking Age, c. 800–1100 CE",
+   "page": "https://nabilrahman.com/norse",
+   "repo": "https://github.com/nabilrahman/norse-prints",
+   "images": [
+    {
+     "slug": "norse-odin",
+     "title": "Odin the Wanderer",
+     "description": "Odin walking the moors at moonrise in a wanderer’s hat and blue cloak, the spear Gungnir as his staff, one eye given for wisdom, his ravens and wolves beside him.",
+     "page": "https://nabilrahman.com/norse#w-norse-odin",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-odin-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-odin-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-odin-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-odin-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-odin-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "norse-thor",
+     "title": "Thor in the Storm",
+     "description": "Thor on a sea cliff under lightning, the hammer Mjölnir raised and his hand on the belt of strength.",
+     "page": "https://nabilrahman.com/norse#w-norse-thor",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-thor-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-thor-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-thor-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-thor-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-thor-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "norse-heimdall",
+     "title": "Heimdall at Bifröst",
+     "description": "The guardian at the foot of the rainbow bridge lifting the Gjallarhorn, whose call will wake the gods at the end of the world.",
+     "page": "https://nabilrahman.com/norse#w-norse-heimdall",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-heimdall-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-heimdall-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-heimdall-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-heimdall-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-heimdall-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "norse-tyr",
+     "title": "Týr and Fenrir",
+     "description": "Týr beside the bound wolf. Fenrir agreed to the fetter only if a god put a hand in his mouth as a pledge; Týr alone was brave enough, knowing he would lose it.",
+     "page": "https://nabilrahman.com/norse#w-norse-tyr",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-tyr-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-tyr-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-tyr-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-tyr-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/norse-prints/main/norse-tyr-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Persian and Mughal miniatures",
+   "era": "1500s–1600s CE",
+   "page": "https://nabilrahman.com/miniatures",
+   "repo": "https://github.com/nabilrahman/miniature-prints",
+   "images": [
+    {
+     "slug": "miniature-rustam",
+     "title": "Rustam and Rakhsh",
+     "description": "The hero of the Book of Kings in his tiger-skin coat and leopard helmet, the ox-headed mace on his shoulder and his horse Rakhsh at his side, under a gold sky.",
+     "page": "https://nabilrahman.com/miniatures#w-miniature-rustam",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-rustam-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-rustam-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-rustam-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-rustam-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-rustam-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "miniature-majnun",
+     "title": "Majnun in the Wilderness",
+     "description": "Driven into the desert by love for Layla, Majnun sits under the night sky holding her letter, and the wild animals gather around him as friends.",
+     "page": "https://nabilrahman.com/miniatures#w-miniature-majnun",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-majnun-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-majnun-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-majnun-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-majnun-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-majnun-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "miniature-poet",
+     "title": "The Poet in the Garden",
+     "description": "A poet writing in a walled spring garden by a tiled stream: cypress, almond blossom, roses and tulips, and a nightingale singing to the rose.",
+     "page": "https://nabilrahman.com/miniatures#w-miniature-poet",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-poet-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-poet-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-poet-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-poet-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-poet-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "miniature-falconer",
+     "title": "Nobleman with a Falcon",
+     "description": "A half-length profile portrait in the manner of Jahangir’s studio, about 1615–1625: muslin jama, jewelled turban ornament, a falcon on the gloved hand and a rose in the other.",
+     "page": "https://nabilrahman.com/miniatures#w-miniature-falconer",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-falconer-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-falconer-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-falconer-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-falconer-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/miniature-prints/main/miniature-falconer-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "image_count": 36
+}
