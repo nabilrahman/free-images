@@ -877,6 +877,150 @@
    ]
   },
   {
+   "name": "The founding of Rome",
+   "era": "Legendary Rome, c. 753–508 BCE; told by Livy and Virgil",
+   "page": "https://nabilrahman.com/rome",
+   "repo": "https://github.com/nabilrahman/rome-prints",
+   "images": [
+    {
+     "slug": "rome-aeneas",
+     "title": "Aeneas Leaves Troy",
+     "description": "As Troy burns, Aeneas carries his old father Anchises on his shoulders and leads his young son Iulus by the hand. Anchises holds the household gods they will carry to a new land in Italy.",
+     "page": "https://nabilrahman.com/rome#w-rome-aeneas",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-aeneas-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-aeneas-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-aeneas-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-aeneas-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-aeneas-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "rome-romulus",
+     "title": "Romulus Ploughs the Furrow",
+     "description": "After the augury of the twelve vultures, Romulus yokes a bull and a cow to a bronze plough and cuts a furrow around the Palatine hill to mark the sacred boundary of his city.",
+     "page": "https://nabilrahman.com/rome#w-rome-romulus",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-romulus-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-romulus-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-romulus-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-romulus-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-romulus-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "rome-numa",
+     "title": "Numa and Egeria",
+     "description": "Rome’s second king met the water nymph Egeria at night in a sacred grove. From her, he said, came the rites, priesthoods and calendar he gave the city.",
+     "page": "https://nabilrahman.com/rome#w-rome-numa",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-numa-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-numa-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-numa-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-numa-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-numa-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "rome-horatius",
+     "title": "Horatius at the Bridge",
+     "description": "As the Etruscan army of Lars Porsena reached the Tiber, Horatius held the wooden bridge alone while the Romans cut it down behind him. Then he leapt into the river and swam back.",
+     "page": "https://nabilrahman.com/rome#w-rome-horatius",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-horatius-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-horatius-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-horatius-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-horatius-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/rome-prints/main/rome-horatius-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
    "name": "Irish myths",
    "era": "Irish legend, written down c. 700–1400 CE",
    "page": "https://nabilrahman.com/celtic",
@@ -2605,5 +2749,5 @@
    ]
   }
  ],
- "image_count": 72
+ "image_count": 76
 }
