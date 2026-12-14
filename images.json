@@ -1597,6 +1597,150 @@
    ]
   },
   {
+   "name": "The byliny",
+   "era": "Kyivan Rus’ heroic songs, set c. 1000 CE",
+   "page": "https://nabilrahman.com/byliny",
+   "repo": "https://github.com/nabilrahman/byliny-prints",
+   "images": [
+    {
+     "slug": "byliny-ilya-muromets",
+     "title": "Ilya Muromets at the Crossroads",
+     "description": "Ilya, a peasant’s son from near Murom, could not walk for thirty-three years. Wandering pilgrims gave him a drink that filled him with strength, and he rode out to become the greatest of the heroes.",
+     "page": "https://nabilrahman.com/byliny#w-byliny-ilya-muromets",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-ilya-muromets-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-ilya-muromets-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-ilya-muromets-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-ilya-muromets-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-ilya-muromets-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "byliny-sadko",
+     "title": "Sadko in the Sea King’s Hall",
+     "description": "Sadko played the gusli so well that the Sea King took him down to his palace on the sea floor. When the king danced to his music, storms rose on the sea above, until Sadko broke his strings.",
+     "page": "https://nabilrahman.com/byliny#w-byliny-sadko",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-sadko-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-sadko-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-sadko-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-sadko-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-sadko-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "byliny-dobrynya",
+     "title": "Dobrynya and the Dragon",
+     "description": "Dobrynya fought the dragon Zmey Gorynych by the Puchai river and later rode into its caves to free Prince Vladimir’s niece and the captives it had taken.",
+     "page": "https://nabilrahman.com/byliny#w-byliny-dobrynya",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-dobrynya-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-dobrynya-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-dobrynya-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-dobrynya-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-dobrynya-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "byliny-mikula",
+     "title": "Mikula the Ploughman",
+     "description": "A prince and his band rode three days to catch up with a ploughman. None of them could pull his maple plough from the furrow; Mikula lifted it with one hand and tossed it aside.",
+     "page": "https://nabilrahman.com/byliny#w-byliny-mikula",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-mikula-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-mikula-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-mikula-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-mikula-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/byliny-prints/main/byliny-mikula-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
    "name": "The Shahnameh",
    "era": "Persian Book of Kings, finished c. 1010 CE",
    "page": "https://nabilrahman.com/shahnameh",
@@ -2317,5 +2461,5 @@
    ]
   }
  ],
- "image_count": 64
+ "image_count": 68
 }
