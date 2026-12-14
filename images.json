@@ -589,6 +589,150 @@
    ]
   },
   {
+   "name": "Korean founding myths",
+   "era": "Korea, legendary founding 2333 BCE; recorded 1145–1281 CE",
+   "page": "https://nabilrahman.com/korea",
+   "repo": "https://github.com/nabilrahman/korea-prints",
+   "images": [
+    {
+     "slug": "korea-hwanung",
+     "title": "Hwanung Descends",
+     "description": "Hwanung came down to the sacred sandalwood tree on Mount Taebaek with three heavenly seals, three thousand followers and the lords of wind, rain and clouds, to rule for the good of all people.",
+     "page": "https://nabilrahman.com/korea#w-korea-hwanung",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-hwanung-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-hwanung-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-hwanung-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-hwanung-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-hwanung-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "korea-dangun",
+     "title": "Dangun Founds Gojoseon",
+     "description": "Dangun, son of Hwanung and the bear woman, founded Gojoseon, the first Korean kingdom, at Asadal. Tradition dates the founding to 2333 BCE, still marked each October as National Foundation Day.",
+     "page": "https://nabilrahman.com/korea#w-korea-dangun",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-dangun-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-dangun-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-dangun-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-dangun-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-dangun-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "korea-jumong",
+     "title": "Jumong at the River",
+     "description": "Fleeing the princes of Buyeo, the archer Jumong reached a river with no boat. He called on his grandfather, the river god, and fish and turtles rose to make a bridge. He went on to found Goguryeo.",
+     "page": "https://nabilrahman.com/korea#w-korea-jumong",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-jumong-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-jumong-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-jumong-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-jumong-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-jumong-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "korea-cheoyong",
+     "title": "Cheoyong’s Dance",
+     "description": "Finding the spirit of plague in his house, Cheoyong did not rage but sang and danced. The spirit knelt, ashamed, and swore never to enter any gate that bore Cheoyong’s image.",
+     "page": "https://nabilrahman.com/korea#w-korea-cheoyong",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-cheoyong-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-cheoyong-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-cheoyong-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-cheoyong-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/korea-prints/main/korea-cheoyong-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
    "name": "Shiva",
    "era": "Vedic and Puranic India",
    "page": "https://nabilrahman.com/shiva",
@@ -2749,5 +2893,5 @@
    ]
   }
  ],
- "image_count": 76
+ "image_count": 80
 }
