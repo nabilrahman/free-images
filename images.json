@@ -1885,6 +1885,150 @@
    ]
   },
   {
+   "name": "The Arthurian legends",
+   "era": "Medieval Britain and France, written c. 1136–1470",
+   "page": "https://nabilrahman.com/arthurian",
+   "repo": "https://github.com/nabilrahman/arthurian-prints",
+   "images": [
+    {
+     "slug": "arthurian-sword-in-stone",
+     "title": "The Sword in the Stone",
+     "description": "A sword stood fixed in an anvil on a stone in a churchyard, and whoever drew it out would be king. Knights and lords failed; the young Arthur drew it out with ease.",
+     "page": "https://nabilrahman.com/arthurian#w-arthurian-sword-in-stone",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-sword-in-stone-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-sword-in-stone-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-sword-in-stone-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-sword-in-stone-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-sword-in-stone-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "arthurian-merlin",
+     "title": "Merlin in Brocéliande",
+     "description": "Merlin, prophet and enchanter, who arranged Arthur’s birth and guided his reign. In the French romances he is enchanted by the Lady of the Lake and sealed away in the forest of Brocéliande.",
+     "page": "https://nabilrahman.com/arthurian#w-arthurian-merlin",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-merlin-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-merlin-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-merlin-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-merlin-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-merlin-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "arthurian-gawain",
+     "title": "Gawain at the Green Chapel",
+     "description": "A year after beheading the Green Knight, Gawain kneels to take the return blow, as promised. The knight spares him with a nick on the neck, for the green girdle he kept back.",
+     "page": "https://nabilrahman.com/arthurian#w-arthurian-gawain",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-gawain-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-gawain-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-gawain-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-gawain-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-gawain-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "arthurian-perceval",
+     "title": "Perceval and the Grail",
+     "description": "At the castle of the wounded Fisher King, Perceval watches the Grail and the bleeding lance pass by, but says nothing. Because he does not ask, the king stays wounded and the land waste.",
+     "page": "https://nabilrahman.com/arthurian#w-arthurian-perceval",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-perceval-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-perceval-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-perceval-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-perceval-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/arthurian-prints/main/arthurian-perceval-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
    "name": "Polynesian voyaging legends",
    "era": "Pacific voyaging, c. 1000–1300 CE",
    "page": "https://nabilrahman.com/polynesian",
@@ -2461,5 +2605,5 @@
    ]
   }
  ],
- "image_count": 68
+ "image_count": 72
 }
