@@ -2173,6 +2173,150 @@
    ]
   },
   {
+   "name": "The Nibelungenlied",
+   "era": "Burgundian legend of the 5th century, written c. 1200",
+   "page": "https://nabilrahman.com/nibelungen",
+   "repo": "https://github.com/nabilrahman/nibelungen-prints",
+   "images": [
+    {
+     "slug": "nibelungen-siegfried",
+     "title": "Siegfried and the Dragon",
+     "description": "Siegfried killed a dragon and bathed in its blood, which made his skin hard as horn. But a linden leaf fell between his shoulders, and that one place stayed open to a blade.",
+     "page": "https://nabilrahman.com/nibelungen#w-nibelungen-siegfried",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-siegfried-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-siegfried-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-siegfried-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-siegfried-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-siegfried-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "nibelungen-hagen",
+     "title": "Hagen Sinks the Treasure",
+     "description": "After killing Siegfried, Hagen took the Nibelung treasure from Kriemhild so she could not buy followers with it, and sank it in the Rhine at Lochheim. The kings swore never to tell where it lay.",
+     "page": "https://nabilrahman.com/nibelungen#w-nibelungen-hagen",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-hagen-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-hagen-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-hagen-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-hagen-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-hagen-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "nibelungen-volker",
+     "title": "Volker Keeps Watch",
+     "description": "At Etzel’s court the Burgundians slept knowing an attack was coming. Volker sat at the hall door with his fiddle and played them to sleep, then kept watch with Hagen, and the armed Huns who came by night turned back.",
+     "page": "https://nabilrahman.com/nibelungen#w-nibelungen-volker",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-volker-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-volker-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-volker-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-volker-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-volker-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "nibelungen-rudiger",
+     "title": "Rüdiger’s Shield",
+     "description": "Bound by oath to Etzel and by friendship to the Burgundians, Rüdiger had to fight his guests. Before the fight he gave Hagen his own shield, and then he fell.",
+     "page": "https://nabilrahman.com/nibelungen#w-nibelungen-rudiger",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-rudiger-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-rudiger-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-rudiger-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-rudiger-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/nibelungen-prints/main/nibelungen-rudiger-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
    "name": "The Arthurian legends",
    "era": "Medieval Britain and France, written c. 1136–1470",
    "page": "https://nabilrahman.com/arthurian",
@@ -2893,5 +3037,5 @@
    ]
   }
  ],
- "image_count": 80
+ "image_count": 84
 }
