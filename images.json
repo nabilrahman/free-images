@@ -2173,6 +2173,150 @@
    ]
   },
   {
+   "name": "The Knight in the Panther’s Skin",
+   "era": "Georgia, written by Shota Rustaveli c. 1190",
+   "page": "https://nabilrahman.com/panther-skin",
+   "repo": "https://github.com/nabilrahman/georgia-prints",
+   "images": [
+    {
+     "slug": "panther-tariel",
+     "title": "Tariel, the Knight in the Panther’s Skin",
+     "description": "A stranger in a panther skin was seen weeping by a stream. He was Tariel, an Indian prince who had lost his beloved Nestan-Darejan, and he wore the skin because the panther reminded him of her.",
+     "page": "https://nabilrahman.com/panther-skin#w-panther-tariel",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-tariel-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-tariel-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-tariel-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-tariel-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-tariel-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "panther-avtandil",
+     "title": "Avtandil Sets Out",
+     "description": "Avtandil, commander of the armies of Arabia, loved the princess Tinatin. She asked him to find the weeping stranger, and he rode out alone to search for him, a quest that lasted years.",
+     "page": "https://nabilrahman.com/panther-skin#w-panther-avtandil",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-avtandil-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-avtandil-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-avtandil-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-avtandil-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-avtandil-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "panther-pridon",
+     "title": "Pridon at the Sea",
+     "description": "Pridon, ruler of the sea city of Mulghazanzar, told Tariel how he once saw a radiant maiden carried across the water in a boat by her captors. He could not reach her. It was the first news of Nestan-Darejan.",
+     "page": "https://nabilrahman.com/panther-skin#w-panther-pridon",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-pridon-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-pridon-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-pridon-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-pridon-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-pridon-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    },
+    {
+     "slug": "panther-lion",
+     "title": "Tariel, the Lion and the Tigress",
+     "description": "Avtandil watched Tariel come upon a lion and a tigress fighting. Tariel killed the lion, then threw down his sword and seized the tigress, who reminded him of his beloved, and killed her too.",
+     "page": "https://nabilrahman.com/panther-skin#w-panther-lion",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "files": {
+      "phone": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-lion-phone-1080x1440.jpg",
+       "width": 1080,
+       "height": 1440
+      },
+      "small-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-lion-small-print-1800x2400.jpg",
+       "width": 1800,
+       "height": 2400
+      },
+      "a4-frame": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-lion-a4-frame-2700x3600.jpg",
+       "width": 2700,
+       "height": 3600
+      },
+      "large-print": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-lion-large-print-4500x6000.jpg",
+       "width": 4500,
+       "height": 6000
+      },
+      "billboard": {
+       "url": "https://raw.githubusercontent.com/nabilrahman/georgia-prints/main/panther-lion-billboard-6912x9216.jpg",
+       "width": 6912,
+       "height": 9216
+      }
+     }
+    }
+   ]
+  },
+  {
    "name": "The Nibelungenlied",
    "era": "Burgundian legend of the 5th century, written c. 1200",
    "page": "https://nabilrahman.com/nibelungen",
@@ -3037,5 +3181,5 @@
    ]
   }
  ],
- "image_count": 84
+ "image_count": 88
 }
